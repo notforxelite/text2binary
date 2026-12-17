@@ -1,3 +1,51 @@
-#body{
+body{
+	background:black;
+	margin:0;
+}
+
+#main{
+width: 90%;
+height: 90vh;
+margin: 2.5em auto;
+background: lightgray;
+border-radius: 2.5em;
+text-align:center;
+}
+h1{
+	margin:0;
+	padding-top:0.5em;
+	font-size:2em;
+	display: inline-block;
+	transform: scaleY(1.3);
+	transform-origin: top;
+	margin-bottom: 0.8em;
+	letter-spacing: 0.3em;
+	text-transform:uppercase;
+	font-family: sans-serif;
+}
+
+#words{
+	display:block;
+	margin:1.5em auto;
+	width:70%;
+	border-radius:3em;
+	padding: 1.2em 1.5em;
+	font-size:1.1em;
+	border:0.1em solid #ccc;
+	box-sizing:border-box;
+}
+
+#result{
+	width:70%;
+	height:12em;
+	margin: 1.5em auto;
+	padding:1em 1.2em;
+	background:white;
+	border:0.1em solid #ccc;
+	border-radius:0.8em;
+	box-sizing:border-box;
+	text-align:left;
+	overflow-y:auto;
+	word-break:break-all;
 
 }
