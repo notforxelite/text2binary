@@ -5,7 +5,7 @@ body{
 
 #main{
 width: 90%;
-height: 90vh;
+min-height: 90vh;
 margin: 2.5em auto;
 background: lightgray;
 border-radius: 2.5em;
@@ -36,9 +36,9 @@ h1{
 }
 
 #result{
-	width:70%;
+	width:100%;
 	height:12em;
-	margin: 1.5em auto;
+	margin: 0;
 	padding:1em 1.2em;
 	background:white;
 	border:0.1em solid #ccc;
@@ -48,4 +48,32 @@ h1{
 	overflow-y:auto;
 	word-break:break-all;
 
+}
+
+#resultwrap{
+	position:relative;
+	width:50%;
+	margin:1.5em auto;
+}
+
+#copy{
+	position:absolute;
+	top:0.5em;
+	right:0.5em;
+	background:#1a73e8;
+	color:white;
+	padding:0.4em 0.9em;
+	border-radius:0.5em;
+	font-size:0.9em;
+	cursor:pointer;
+
+}
+#copy:hover{
+	background:#4a93f0;
+}
+@media (max-width:40em){
+	#words, #resultwrap {width:85%;}
+	h1{
+	font-size:1.5em;
+}
 }
